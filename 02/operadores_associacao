@@ -1,0 +1,10 @@
+#
+curso = "Curso de Python"
+frutas = ["laranja", "banana", "uva"]
+saques = [1500, 100]
+
+print("Python" in curso)
+
+print("macã" not in frutas)
+
+print(200 in saques)
