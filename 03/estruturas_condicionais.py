@@ -47,7 +47,7 @@ if conta_normal:
 
 if conta_premium:
     print("Conta premium selecionada.")
-    if saldo >= valor_saque:
+    if saldo >= saque:
         print("Saque realizado com sucesso!")
     else:
         print("Saldo insuficiente para realizar o saque.")
