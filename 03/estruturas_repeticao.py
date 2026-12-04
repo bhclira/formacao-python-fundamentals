@@ -1,40 +1,40 @@
-# # repetir um techo de codigo um determinado numero de vezes
+# repetir um techo de codigo um determinado numero de vezes
 
-# # 1. comando for
+# 1. comando for
 
-# # repita 5 vezes
-# for i in range(5):
-#     print('Repetição número: ', i)
-#     i += 1
+# repita 5 vezes
+for i in range(5):
+    print('Repetição número: ', i)
+    i += 1
 
-# # percorrer string
-# texto = input("Digite um texto: ")
-# VOGAIS = "AEIOU"
+# percorrer string
+texto = input("Digite um texto: ")
+VOGAIS = "AEIOU"
 
-# for letra in texto:
-#     if letra.upper() in VOGAIS:
-#         print(f"A letra '{letra.upper()}' é uma vogal.")
-#     else:
-#         print(f"A letra '{letra.upper()}' não é vogal.")
+for letra in texto:
+    if letra.upper() in VOGAIS:
+        print(f"A letra '{letra.upper()}' é uma vogal.")
+    else:
+        print(f"A letra '{letra.upper()}' não é vogal.")
 
-#     # range
+    # range
 
-# # list(range(4))
-# # > [0,1,2,3]
+# list(range(4))
+# > [0,1,2,3]
 
-# # tabuada de um numero
+# tabuada de um numero
 
-# numero = int(input("Digite um número para ver sua taboada: "))
+numero = int(input("Digite um número para ver sua taboada: "))
 
-# for i in range (1, 11): 
-#     resultado = numero * i
-#     print(f"{numero} x {i} = {resultado}")
+for i in range (1, 11): 
+    resultado = numero * i
+    print(f"{numero} x {i} = {resultado}")
 
-# # com argumento step
+# com argumento step
 
-# # tabuada do 5 usando built-in range
-# for numero in range(5, 51, 5):
-#     print(numero, end=" ")
+# tabuada do 5 usando built-in range
+for numero in range(5, 51, 5):
+    print(numero, end=" ")
 
 # executar ate que algo aconteça WHILE
 
